@@ -2,4 +2,4 @@ Named entities: [[PERSON|Person]], PLACE, BIBLIOGRAPHY, [[INSCRIPTION|Inscriptio
 
 Guidelines/vocabularies for:
 * [[languages|Languages]]
-* dates
+* [[dates|Dates]]
