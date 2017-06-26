@@ -28,5 +28,18 @@ Expected search behavior:
 * "pujitinā" should NOT match `'<app><lem>sujivinā</lem><rdg source="#G">pu<unclear>va</unclear>jitinā</rdg><rdg source="#AS">pujitinā</rdg></app>'` (N5)
 * I'm not sure what the expected behavior for choice/sic and choice/corr is right now.
 
+# The apparatus
+```
+<div type="apparatus">
+  <listApp>
+    <app loc="1">
+      <lem source="bibl:source1">LEMMA READ IN THE TEXT</lem>
+      <rdg source="bibl:source2 bibl:source2">VARIANT READING</rdg>
+    </app>
+  </listApp>
+</div>
+```
+Each apparatus entry is contained in an `<app>` element, which is contained within a `<listApp>` element. The `<app>` element has a `@loc` value corresponding to the line of text (or other reference point) where the variation occurs. The `<app>` element typically has one `<lem>` element (the lemma) and one or more `<rdg>` elements, which give variant readings. The *source* of the reading is usually specified with a bibliographic reference given in the `@source` attribute.
+
 # The translation
 `<div type="translation">`
