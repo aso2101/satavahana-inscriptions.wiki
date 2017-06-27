@@ -3,6 +3,29 @@ See the EpiDoc guidelines for general encoding instructions.
 Inscription documents have the filename of their ID (e.g., Am473 is Am473.xml) and they all are stored in /data.
 
 # The header
+`<teiHeader>`
+
+## The source description
+`<sourceDesc>`
+
+To describe the *support* we use a number of project-internal conventions. The basic format of the support description is:
+```
+<supportDesc>
+  <support>
+    <p><material>Ivory</material> <objectType>seal</objectType>; <dimensions unit="cm"><width="X"/><height="Y"/><depth="Z"/></dimensions>.</p>
+  </support>
+</supportDesc>
+```
+The support thus includes information about the *size* of the object (in the `<dimensions`> tag, its material, and what type of object it is. Possible values for `<objectType>` are:
+* Memorial pillar, Āyaka pillar, Maṇḍapa Pillar, Pillar: consolidate?
+* Copper plates
+* Chattra
+* Slab (probably differentiate into floor slab, encasement slab, etc.)
+* Seal
+* Pilaster
+* Beam
+* Image (of what?)
+* Buddhapāda
 
 # The bibliography
 `<div type="bibliography">`
