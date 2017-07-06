@@ -4,3 +4,4 @@ Guidelines/vocabularies for:
 * [[languages|Languages]]
 * [[dates|Dates]]
 * [[keywords|Inscription Keywords]]
+* [[objectType|Object Types]]
