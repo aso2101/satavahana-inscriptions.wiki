@@ -51,6 +51,21 @@ Use the following format:
 ## Social states 
 For ‘social identifiers,’ we use `<state>`
 
+## Political states (including titles)
+
+    <state type="political" key="terms:Bhojaka">
+      <desc>Bhojaka</desc>
+    </state>
+
+## Family affiliations
+When a person is described as belonging to a particular family (or kinship group), often with a name in the genitive plural, we write this using the following format:
+
+    <state type="familial">
+      <desc>Mahākulakiya</desc>
+    </state>
+
+Note that the family name is in the stem form in the `<desc>` element, not in the genitive plural form; it is also unnormalized.
+
 ## Occupations
 For occupations, we use `<occupation>` with a link to a list of occupations:
 
